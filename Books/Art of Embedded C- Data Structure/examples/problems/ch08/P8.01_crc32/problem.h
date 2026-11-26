@@ -1,4 +1,4 @@
-/* P8.01 — CRC-32 for a firmware image (§8.1.4) */
+/* P8.01 — CRC-32 for a firmware image (§8.1.3) */
 #ifndef PROBLEM_H
 #define PROBLEM_H
 #include <stdbool.h>

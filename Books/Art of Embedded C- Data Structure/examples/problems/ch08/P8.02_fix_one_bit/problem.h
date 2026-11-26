@@ -1,4 +1,4 @@
-/* P8.02 — Repair one flipped bit (§8.1.4) */
+/* P8.02 — Repair one flipped bit (§8.1.3) */
 #ifndef PROBLEM_H
 #define PROBLEM_H
 #include <stdbool.h>

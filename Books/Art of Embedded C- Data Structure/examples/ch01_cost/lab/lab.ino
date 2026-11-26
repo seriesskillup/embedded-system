@@ -1,6 +1,6 @@
 /* Chapter 1 labs — the menu.
  * Board: Seeed Studio XIAO SAMD21 (MCU SAMD21G18A, core Cortex-M0+, 48 MHz).
- * Needs the AecBench library (examples/libraries/AecBench; Chapter 0).
+ * Needs the AecBench library (examples/libraries/AecBench; book, Appendix A, §A.4).
  *
  * Each lab is in its own file:   src/lab_1_1.c ... src/lab_1_3.c
  * Your turn (the lab tasks):     src/your_turn.c   (the only file you change)

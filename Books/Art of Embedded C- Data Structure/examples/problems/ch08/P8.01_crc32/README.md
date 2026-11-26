@@ -1,8 +1,8 @@
 # P8.01 (M) — CRC-32 for a firmware image
 
-Chapter 8, §8.1.4. Level: **Medium**.
+Chapter 8, §8.1.3. Level: **Medium**.
 
-**The situation.** A firmware update arrives in blocks; the whole image of 40 KB ends with a CRC-32, the same CRC as in Ethernet and ZIP files. A 16-bit CRC is too short for so many bytes (§8.1.4).
+**The situation.** A firmware update arrives in blocks; the whole image of 40 KB ends with a CRC-32, the same CRC as in Ethernet and ZIP files. A 16-bit CRC is too short for so many bytes (§8.1.3).
 
 **Your task.** Complete `crc32`: the reflected CRC-32 (polynomial `0xEDB88320` in the reflected form, start value `0xFFFFFFFF`, final XOR `0xFFFFFFFF`).
 

@@ -1,8 +1,8 @@
 # P8.02 (M) — Repair one flipped bit
 
-Chapter 8, §8.1.4. Level: **Medium**.
+Chapter 8, §8.1.3. Level: **Medium**.
 
-**The situation.** A data packet of 17 bytes (15 bytes and the CRC-16 of §8.1.4) arrives with a bad CRC. For a short packet, the CRC-16 can do more than detect: if exactly one bit flipped, the CRC tells which one, because every single-bit error gives a different CRC.
+**The situation.** A data packet of 17 bytes (15 bytes and the CRC-16 of §8.1.3) arrives with a bad CRC. For a short packet, the CRC-16 can do more than detect: if exactly one bit flipped, the CRC tells which one, because every single-bit error gives a different CRC.
 
 **Your task.** Complete `fix_one_bit`. `p[0..len)` holds the data and the 2 CRC bytes (high byte first) at the end. If the CRC is right, return -1. If one flipped bit (anywhere, also in the CRC) explains the error, flip it back and return its bit number (`8 × byte + bit`, bit 0 = least significant). Otherwise return -2 and leave `p` unchanged. `len` ≤ 64.
 

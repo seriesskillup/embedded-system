@@ -1,4 +1,4 @@
-/* Chapter 0 — the bench check (XIAO SAMD21). Upload it once after the setup of the Lab Manual, Chapter 0.
+/* The bench check (XIAO SAMD21). Upload it once after the setup of the book, Appendix A, and the Lab Manual, Setting Up the Bench.
  * It checks that the board, the IDE and the bench kit AecBench work together, and prints a few first costs:
  * the overhead of a measurement, one addition, a division against a shift, a read from flash and from RAM.
  * Open the Serial Monitor at 115200 baud. Probe A (D9) pulses during every measured section.
@@ -13,7 +13,7 @@ static volatile uint32_t a = 1000003u, b = 7u;
 
 void setup(void)
 {
-    bench_begin("Art of Embedded C: Data Structures for Firmware, Chapter 0: bench check");
+    bench_begin("Art of Embedded C: Data Structures for Firmware: bench check");
     for (int i = 0; i < 64; i++) table_ram[i] = table_flash[i];
     bench_println("The measuring: min and max of 100 runs, the overhead already subtracted");
     BENCH("  an empty section           ", { });

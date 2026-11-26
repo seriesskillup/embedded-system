@@ -10,7 +10,7 @@
  *   bench_print(...)              print text and numbers on the Serial Monitor
  *   bench_begin(), bench_menu()   used by lab.ino only
  *
- * Cycle counts come from SysTick (§1.1.6; Chapter 1, §1.7). They are valid for a
+ * Cycle counts come from SysTick (Chapter 1, §1.1.6 and §1.7). They are valid for a
  * section shorter than one SysTick period (1 ms = 48 000 cycles). For longer code use micros().
  * Install: copy the folder AecBench into <sketchbook>/libraries, then restart the Arduino IDE.
  * The timer uses TC3 and its interrupt handler: do not use TC3 in a sketch that uses this kit.

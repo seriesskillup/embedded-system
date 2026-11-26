@@ -2,8 +2,8 @@
 
 | ID | Level | Section | Problem |
 |---|---|---|---|
-| P8.01 | M | §8.1.4 | [CRC-32 for a firmware image](P8.01_crc32/README.md) |
-| P8.02 | M | §8.1.4 | [Repair one flipped bit](P8.02_fix_one_bit/README.md) |
+| P8.01 | M | §8.1.3 | [CRC-32 for a firmware image](P8.01_crc32/README.md) |
+| P8.02 | M | §8.1.3 | [Repair one flipped bit](P8.02_fix_one_bit/README.md) |
 | P8.03 | E | §8.2 | [The first packet type seen only once](P8.03_first_single_type/README.md) |
 | P8.04 | E | §8.2 | [Did the gateway lose a packet?](P8.04_same_types/README.md) |
 | P8.05 | M | §8.3 | [Service commands by hash](P8.05_command_words/README.md) |

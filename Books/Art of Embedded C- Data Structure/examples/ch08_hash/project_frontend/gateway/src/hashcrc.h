@@ -1,4 +1,4 @@
-/* Chapter 8 — Direct Tables and Hash Tables, on the radio gateway (and the CRC of §8.1.4). Portable C17, no heap.
+/* Chapter 8 — Direct Tables and Hash Tables, on the radio gateway (and the CRC of §8.1.3). Portable C17, no heap.
  *
  * The packets of the nodes (binary, little-endian fields, CRC at the end, most significant byte first):
  *   [0] type  [1..4] node ID (32 bits)  [5..6] seq  [7] len  [8 .. 8+len) payload  [8+len, 9+len] CRC-16
@@ -50,7 +50,7 @@ bool      ht_find(const ht_t *t, uint32_t key, uint16_t *value, uint8_t *probes)
 bool      ht_remove(ht_t *t, uint32_t key);                      /* leaves a tombstone (HT_DELETED) */
 bool      seq_is_new(uint16_t *last_seq, uint16_t seq);          /* newer than the last one (wrap-safe, §8.1.3)? */
 
-/* §8.1.4 error detection */
+/* §8.1.3 error detection */
 uint8_t  parity8(uint8_t x);
 uint8_t  sum8(const uint8_t *d, size_t n);                       /* 8-bit sum, then two's complement */
 uint16_t fletcher16(const uint8_t *d, size_t n);

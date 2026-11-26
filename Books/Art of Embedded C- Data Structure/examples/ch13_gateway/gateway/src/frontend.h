@@ -1,7 +1,7 @@
 /* Chapter 8 project, extended in Chapter 13 — the packet front end of the radio gateway (reference solution).
- * Bytes from the radio module -> one packet (length byte, gap of 3 ms = a new packet) -> the CRC (§8.1.4)
+ * Bytes from the radio module -> one packet (length byte, gap of 3 ms = a new packet) -> the CRC (§8.1.3)
  * -> the type table (§8.2) -> the node table (§8.3, §8.4) -> repeats dropped by sequence number -> one record line.
- * The list of joined nodes is kept in flash, in two copies with a sequence number and a CRC (§8.1.4).
+ * The list of joined nodes is kept in flash, in two copies with a sequence number and a CRC (§8.1.3).
  */
 #ifndef FRONTEND_H
 #define FRONTEND_H

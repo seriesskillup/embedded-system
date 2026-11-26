@@ -18,4 +18,4 @@ The repository keeps developing after the book is printed. Bugs are fixed, tests
 
 ## Board setup
 
-The setup of the board, the Arduino IDE and the bench kit is in the book's Appendix A, *Toolchain and Host Setup*: the tools of each level, the build lines and a first check.
+The tools of each level, the build lines, the bench kit and a first check are in the book, Appendix A, *Toolchain and Host Setup* (with §1.1.6). Pictures of the installation steps will be added here.

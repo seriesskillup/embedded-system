@@ -57,7 +57,7 @@ int main(void)
         }
     }
 
-    /* §8.1.4 check values: "123456789" */
+    /* §8.1.3 check values: "123456789" */
     const uint8_t msg[] = "123456789";
     assert(crc16_ccitt_bitwise(msg, 9) == 0x29B1u);                 /* CRC-16/CCITT-FALSE check value */
     uint16_t tab[256]; crc16_ccitt_make_table(tab);
